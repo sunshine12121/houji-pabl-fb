@@ -545,7 +545,9 @@
       "QcomPkg/Drivers/VcsDxe/VcsDxe.inf": "8bd3b475-401a-4b0b-9315-edee61a1eae5",
       "QcomPkg/Drivers/VerifiedBootDxe/VerifiedBootDxe.inf": "fd975fb5-92c3-40b3-b05c-9c434326ab64",
       "QcomPkg/Drivers/XhciDxe/XhciDxe.inf": "b7f50e91-a759-412c-ade4-dcd03e7f7c28",
-      "QcomPkg/Drivers/XhciPciEmulation/XhciPciEmulation.inf": "beb12bee-f6e1-11e1-9fb8-6c626de4aeb1"
+      "QcomPkg/Drivers/XhciPciEmulation/XhciPciEmulation.inf": "beb12bee-f6e1-11e1-9fb8-6c626de4aeb1",
+      "QcomPkg/Drivers/Smp2pDxe/Smp2pDxe.inf": "23f4e10e-3050-4073-b94c-b80d7ebc959e",
+      "QcomPkg/Drivers/RscDxe/RscDxe.inf": "ea888df7-d431-44af-844c-7b29390f2758"
     },
     "patched_dxe_sha256": {
       "QcomWDogDxe": "a46318a52aa819d6711c4d418a6886effb8843b91aa2dc1788a6808604d664a3",
