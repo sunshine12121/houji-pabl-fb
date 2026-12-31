@@ -17,6 +17,13 @@
  * off, so plain stp writes land in DDR and the display engine sees them.
  */
 
+#ifndef UEFI_BASE
+#error "UEFI_BASE must be defined via -DUEFI_BASE (from device json bootshim.uefi_base)"
+#endif
+#ifndef UEFI_SIZE
+#error "UEFI_SIZE must be defined via -DUEFI_SIZE (from device json bootshim.uefi_size)"
+#endif
+
 .section .text
 .global _start
 
@@ -25,9 +32,9 @@ _start:
     b       stage1
 
 .org 0x08
-    .word 0xFF400000          /* UEFI_BASE (stock header layout) */
+    .word UEFI_BASE           /* UEFI_BASE (stock header layout, json-driven) */
 .org 0x10
-    .word 0x00400000          /* UEFI_SIZE (stock header layout) */
+    .word UEFI_SIZE           /* UEFI_SIZE (stock header layout, json-driven) */
 .org 0x38
     .ascii "ARMd"             /* stock magic */
 
@@ -41,8 +48,8 @@ stage1:
     bl      paint
 
     /* copy UEFI_SIZE bytes: [fd_data] -> UEFI_BASE */
-    movz    x5, #0xFF40, lsl #16
-    movz    x6, #0x0040, lsl #16
+    ldr     x5, =UEFI_BASE
+    ldr     x6, =UEFI_SIZE
     mov     x4, x1
 copy_loop:
     ldp     x2, x3, [x4], #16
@@ -64,7 +71,7 @@ copy_loop:
     movk    x10, #0xFFFF, lsl #16
     bl      paint
 
-    movz    x5, #0xFF40, lsl #16
+    ldr     x5, =UEFI_BASE
     br      x5
 
 paint:

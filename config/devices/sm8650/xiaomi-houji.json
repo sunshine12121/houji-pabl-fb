@@ -17,7 +17,7 @@
   "extra_submodules": [],
   "bootshim": {
     "mode": "custom_asm",
-    "uefi_base": "0xFF400000",
+    "uefi_base": "0xFF300000",
     "uefi_size": "0x00400000",
     "custom_src": "BootShimDiag/houji_paint.S"
   },
@@ -477,7 +477,7 @@
       },
       {
         "name": "UEFI FD",
-        "addr": "0xFF400000",
+        "addr": "0xFF300000",
         "length": "0x00400000"
       },
       {
