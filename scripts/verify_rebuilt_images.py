@@ -399,9 +399,10 @@ def verify_universal_core(
     assert abl_hob_guid_bytes in pei_pe, (
         f"{img_path.name}: PeiUniCore missing gPablAblFdtHobGuid"
     )
-    assert has_le_u32(pei_pe, 0x444C534D) or has_arm64_movz_imm16(pei_pe, 0x534D), (
-        f"{img_path.name}: PeiUniCore missing LIVE_RING seal magic 'MSLD'"
-    )
+    if vcfg.get("screen_serial_enabled", True):
+        assert has_le_u32(pei_pe, 0x444C534D) or has_arm64_movz_imm16(pei_pe, 0x534D), (
+            f"{img_path.name}: PeiUniCore missing LIVE_RING seal magic 'MSLD'"
+        )
 
     assert b"Skipping low RAM entry" in ram_pe, (
         f"{img_path.name}: RamPartitionDxe missing underflow fix"
