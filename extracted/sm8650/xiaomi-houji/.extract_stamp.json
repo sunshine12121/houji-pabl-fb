@@ -1,7 +1,7 @@
 {
   "device_spec": "sm8650/xiaomi-houji",
   "baseline_version": "HOUJI-STOCK-2023-10-31",
-  "profile_extract_digest": "b5c9a4d95850a09a2ff061dd31f97d82a72ffad646271793e9729e6003b43bd7",
+  "profile_extract_digest": "b2768d7e19b3b4032b04ecb45077a4a31841bf5f8eabc73f12249a2e6295be5b",
   "uefi_elf_sha256": "3e6547eab50f108a0de1e78b335fb1dceced9fffa07437c1138fbd7e5525c92c",
   "vendor_boot_sha256": "126b621f13570f8f37769490e9441faa8ac61d39d53a37c979298e0337bae1e4",
   "android_dtb_sha256": "f309cbed166206be2c266f39cdcebad40dd78c6f9c0a7d6e069ffbdbfba74f35",
@@ -54,7 +54,7 @@
     "Binaries/QcomPkg/Drivers/VcsDxe/VcsDxe.efi": "f0b46b0d40e7657b79be9ae051455c49fe6621c51280f29e6b38666399832a4e",
     "Binaries/QcomPkg/Drivers/VcsDxe/VcsDxe.depex": "c8001e9cea134cf8205ad4167fd0ff3b8dab6ecf325c723158cc6916e4a9b1cf",
     "Binaries/QcomPkg/Drivers/VcsDxe/VcsDxe.inf": "cfa30e0d069fd07536bb68bb592a05b388e55fceabd33d31099a8ccd79eda396",
-    "Binaries/QcomPkg/Drivers/ClockDxe/ClockDxe.efi": "41681825ae9dafaaca358412d09a16263200d4bc6ee83dc49d3cd17e7dc64bf7",
+    "Binaries/QcomPkg/Drivers/ClockDxe/ClockDxe.efi": "37fd94c93442be57f0745264131756939e3104980d2220f7b0b6f0bd7662519c",
     "Binaries/QcomPkg/Drivers/ClockDxe/ClockDxe.depex": "c8001e9cea134cf8205ad4167fd0ff3b8dab6ecf325c723158cc6916e4a9b1cf",
     "Binaries/QcomPkg/Drivers/ClockDxe/ClockDxe.inf": "5c3be97e01c91a711ca33cd0e566b0714c2a780a0e7cbe44568632aa258bbcf0",
     "Binaries/QcomPkg/Drivers/ICBDxe/ICBDxe.efi": "8170090777e8a1076e4228c14f591411b2688903e01e3ae72ccd5b2d1b1107f7",

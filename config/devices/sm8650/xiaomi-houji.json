@@ -374,32 +374,8 @@
       ],
       "ClockDxe": [
         [
-          "0x1188",
-          "2a000094"
-        ],
-        [
-          "0x1200",
-          "b4000094"
-        ],
-        [
-          "0x7DBC",
-          "01000014"
-        ],
-        [
-          "0x7DFC",
-          "01000014"
-        ],
-        [
-          "0x7B28",
-          "1f2003d5"
-        ],
-        [
-          "0x7B7C",
-          "1f2003d5"
-        ],
-        [
-          "0x1F3C",
-          "c0035fd6"
+          "0xA6F4",
+          "000080d2c0035fd6"
         ]
       ],
       "I2C": [
@@ -576,7 +552,7 @@
       "UsbConfigDxe": "91b4f46ffa442ad9a82cde42408964bc64ae468cb33928847306b03175b31fbf",
       "PmicDxe": "3b2fe434504c20b203b6b9a6fda13e0a75ad239d195458382f71796062334ad2",
       "QcomChargerDxeLA": "9fb433dc51f59877bc8deab4eb334d26dd8172898956882fc2aaa351031e2f6b",
-      "ClockDxe": "41681825ae9dafaaca358412d09a16263200d4bc6ee83dc49d3cd17e7dc64bf7",
+      "ClockDxe": "37fd94c93442be57f0745264131756939e3104980d2220f7b0b6f0bd7662519c",
       "I2C": "2b063cb636687c51310f87a7ab8126a1f5ea9b4c739465398d88d1a03c3fd6ab",
       "UFSDxe": "441535e595f8c0ea51da25eb7019e8bd3c1ee9e855e90a9d1fe6f6d398f7d3ec",
       "SPMI": "26e3d9e69f65d46413c57ed4f5f487bec2582e47dab48356b80b128bdbcf2f2b"
