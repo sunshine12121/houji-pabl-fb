@@ -50,6 +50,8 @@ PablUiFormatBatteryInfo (
   )
 {
   EFI_STATUS                Status;
+  EFI_STATUS                LocStatus = EFI_NOT_READY;
+  EFI_STATUS                IsPowerOkStatus = EFI_NOT_READY;
   EFI_CHARGER_EX_PROTOCOL  *ChgDetectProtocol = NULL;
   EFI_CHARGER_EX_FLASH_INFO FlashInfo = {0};
   UINT32                    BattVoltage = 0U;
@@ -60,16 +62,17 @@ PablUiFormatBatteryInfo (
   AsciiSPrint (Msg, MsgSize, "%a", PablStr (STR_BATT_UNAVAIL));
   *FgColor = BGR_YELLOW;
 
-  Status = gBS->LocateProtocol (&gChargerExProtocolGuid, NULL,
-                                (VOID **)&ChgDetectProtocol);
-  if (EFI_ERROR (Status) || (ChgDetectProtocol == NULL)) {
+  LocStatus = gBS->LocateProtocol (&gChargerExProtocolGuid, NULL,
+                                   (VOID **)&ChgDetectProtocol);
+  if (EFI_ERROR (LocStatus) || (ChgDetectProtocol == NULL)) {
+    AsciiSPrint (Msg, MsgSize, "Batt diag: ChgEx loc %r", LocStatus);
     return;
   }
 
   if (ChgDetectProtocol->Revision >= CHARGER_EX_REVISION) {
-    Status = ChgDetectProtocol->IsPowerOk (
+    IsPowerOkStatus = ChgDetectProtocol->IsPowerOk (
         EFI_CHARGER_EX_POWER_FLASH_BATTERY_VOLTAGE_TYPE, &FlashInfo);
-    if (!EFI_ERROR (Status)) {
+    if (!EFI_ERROR (IsPowerOkStatus)) {
       BOOLEAN IsOk = FlashInfo.bCanFlash &&
                      (FlashInfo.BattCurrVoltage >= FlashInfo.BattRequiredVoltage);
       AsciiSPrint (
@@ -90,6 +93,11 @@ PablUiFormatBatteryInfo (
   if (!EFI_ERROR (Status)) {
     AsciiSPrint (Msg, MsgSize, PablStr (STR_BATT_MV_FMT), BattVoltage);
     *FgColor = BGR_WHITE;
+  } else {
+    AsciiSPrint (Msg, MsgSize,
+                 "Batt diag: loc %r, IsOk %r, Gv %r",
+                 LocStatus, IsPowerOkStatus, Status);
+    *FgColor = BGR_YELLOW;
   }
 }
 

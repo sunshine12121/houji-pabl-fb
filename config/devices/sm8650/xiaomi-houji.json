@@ -370,6 +370,10 @@
         [
           "0xE3BC",
           "28038052"
+        ],
+        [
+          "0x4BD0",
+          "c80000902000805200c11039"
         ]
       ],
       "ClockDxe": [
@@ -553,7 +557,7 @@
       "QcomWDogDxe": "a46318a52aa819d6711c4d418a6886effb8843b91aa2dc1788a6808604d664a3",
       "UsbConfigDxe": "91b4f46ffa442ad9a82cde42408964bc64ae468cb33928847306b03175b31fbf",
       "PmicDxe": "3b2fe434504c20b203b6b9a6fda13e0a75ad239d195458382f71796062334ad2",
-      "QcomChargerDxeLA": "611905ce87f3b645865dcb300bae54ad47670d10cac8a8b91981d82425269d99",
+      "QcomChargerDxeLA": "6dacb4f4946508720eaca7ef8352e48a8fc34c729a5e2f7f129dfe74c8947392",
       "ClockDxe": "37fd94c93442be57f0745264131756939e3104980d2220f7b0b6f0bd7662519c",
       "I2C": "2b063cb636687c51310f87a7ab8126a1f5ea9b4c739465398d88d1a03c3fd6ab",
       "UFSDxe": "441535e595f8c0ea51da25eb7019e8bd3c1ee9e855e90a9d1fe6f6d398f7d3ec",
