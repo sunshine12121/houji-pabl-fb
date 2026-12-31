@@ -1,7 +1,7 @@
 {
   "device_spec": "sm8650/xiaomi-houji",
   "baseline_version": "HOUJI-STOCK-2023-10-31",
-  "profile_extract_digest": "26e0c4a84f05ab59df19d174b8b9940f234714901ad929e539df837f938e8a24",
+  "profile_extract_digest": "d38b922a84ff313c894ee266305783cb7aa9be2414a0bb11b397f90504b46656",
   "uefi_elf_sha256": "3e6547eab50f108a0de1e78b335fb1dceced9fffa07437c1138fbd7e5525c92c",
   "vendor_boot_sha256": "126b621f13570f8f37769490e9441faa8ac61d39d53a37c979298e0337bae1e4",
   "android_dtb_sha256": "f309cbed166206be2c266f39cdcebad40dd78c6f9c0a7d6e069ffbdbfba74f35",
@@ -127,7 +127,7 @@
     "Binaries/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.efi": "c5d4f5ba15787072b701085fa52142e0081802ce789fe6c1c8b3b74e065e6b93",
     "Binaries/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.depex": "557c754d26e2667287367a856ea5fcd584f35ab796d24a6a875d1648a4637d23",
     "Binaries/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf": "d96f65d31d0333b5f6d50f7aee03a73083505048b4eae31c80dce0ac7cc5c05e",
-    "Binaries/QcomPkg/Drivers/QcomChargerDxeLA/QcomChargerDxeLA.efi": "9fb433dc51f59877bc8deab4eb334d26dd8172898956882fc2aaa351031e2f6b",
+    "Binaries/QcomPkg/Drivers/QcomChargerDxeLA/QcomChargerDxeLA.efi": "a72b7a9abc8a424b26d867dac60a6b401a0006033674291df9c6d77eb30a3b5a",
     "Binaries/QcomPkg/Drivers/QcomChargerDxeLA/QcomChargerDxeLA.depex": "557c754d26e2667287367a856ea5fcd584f35ab796d24a6a875d1648a4637d23",
     "Binaries/QcomPkg/Drivers/QcomChargerDxeLA/QcomChargerDxeLA.inf": "dbd22cf095bbf6c24702960e49b486177b485dcbdc6e39181adaa55b8958dbed",
     "Binaries/QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.efi": "bd960831cac829b8c64c498ef025bc43af531265ea482bc7861f3f9fcbb11401",
