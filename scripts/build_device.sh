@@ -453,6 +453,8 @@ if [ "${CFG_BOOTSHIM_MODE}" = "custom_asm" ]; then
     "${CLANG_BIN%/}/llvm-objcopy" -O binary \
         "Build/${CFG_PACKAGE}/BootShim_custom.elf" "Build/${CFG_PACKAGE}/BootShim_custom.bin"
     BOOTSHIM_BIN="Build/${CFG_PACKAGE}/BootShim_custom.bin"
+    mkdir -p BootShim
+    cp -f "${BOOTSHIM_BIN}" "BootShim/BootShim.bin"
 else
     if [ "${NEED_CLEAN}" -eq 0 ] && [ -f "BootShim/BootShim.bin" ] && \
        [ -f "${BOOTSHIM_SPEC_FILE}" ] && \
