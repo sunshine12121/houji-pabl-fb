@@ -132,7 +132,12 @@ jobs:
                   / cfg["device"]
                   / "Binaries"
               )
-              needs_seed = bool(ext) and not overlay_bin_dir.is_dir()
+              extracted_stamp = Path("extracted") / cfg["soc"] / cfg["device"] / ".extract_stamp.json"
+              needs_seed = (
+                  bool(ext)
+                  and not overlay_bin_dir.is_dir()
+                  and not extracted_stamp.is_file()
+              )
               seed_asset = ext.get("seed_asset") or f"{cfg['soc']}-{cfg['device']}.tar.xz"
               if needs_seed and not has_seed_token:
                   skipped_seed_specs.append(spec)
