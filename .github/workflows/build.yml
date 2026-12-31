@@ -378,12 +378,24 @@ jobs:
           cat "output/dist/${{ matrix.target.spec }}/SHA256SUMS.txt"
 
       - name: Upload verified build artifacts
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: pabl-fb-${{ matrix.target.slug }}-${{ github.sha }}
           path: output/dist/${{ matrix.target.spec }}
           retention-days: 30
           if-no-files-found: error
+
+      - name: Upload diagnostics on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diag-${{ matrix.target.slug }}-${{ github.sha }}
+          path: |
+            output/
+            Build/${{ matrix.target.spec }}.log
+          retention-days: 7
+          if-no-files-found: ignore
 
   build-module:
     name: Build Android OTA Bridge Module
