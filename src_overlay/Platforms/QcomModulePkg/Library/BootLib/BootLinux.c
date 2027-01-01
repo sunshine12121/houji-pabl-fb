@@ -3695,19 +3695,6 @@ LoadAddrAndDTUpdate (BootInfo *Info, BootParamlist *BootParamlistPtr)
                                       KmLine, AsciiStrLen (KmLine),
                                       FALSE);
 
-        /* HyperOS FBE keys are validated against the bootloader lock state
-         * carried by androidboot.flash.locked.  Recovery (TWRP) sessions that
-         * miss this line make the next normal boot treat the device as
-         * lock-state-changed and demand a data wipe.  Emit it consistently
-         * with vbmeta.device_state on every path, recovery included. */
-        CONST CHAR8 *FlashLockedLine =
-          RealOrange ? "androidboot.flash.locked=0"
-                     : "androidboot.flash.locked=1";
-        AppendBootConfigLineIfUnique (MergedBc, MaxMergedLen, &MergedLen,
-                                      FlashLockedLine,
-                                      AsciiStrLen (FlashLockedLine),
-                                      FALSE);
-
         HaveVbhInfo = GetNoAvbProvisionedVbmetaInfo (
                         CmdlineDigest,
                         sizeof (CmdlineDigest),
