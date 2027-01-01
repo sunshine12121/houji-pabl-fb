@@ -56,10 +56,12 @@
       "Xiaomi",
       "Xiaomi 14"
     ],
-    "abl_product": null,
+    "abl_product": "houji",
     "banner_model": "Xiaomi 14",
     "local_extracted_dir": null,
-    "omitted_dxe_guids": [],
+    "omitted_dxe_guids": [
+      "3cf7f36e-5a97-496a-bb4b-d4f9937fa311"
+    ],
     "required_dxe_guids": {},
     "required_raw_files": [
       "Panel_N11u_42_02_0a_amoled_dsc_cmd.xml",
@@ -299,10 +301,6 @@
         "1d9cc582-7a90-4109-835b-0cb05b6762e1"
       ],
       [
-        "QRKSDxe",
-        "3cf7f36e-5a97-496a-bb4b-d4f9937fa311"
-      ],
-      [
         "ParserDxe",
         "4a568b8a-4d9d-4984-9c75-cee33698e451"
       ],
@@ -471,7 +469,8 @@
     "check_bds_linuxloader_only": true,
     "check_sec_finder_unit": false,
     "check_gpt4_templates": false,
-    "screen_serial_enabled": false
+    "screen_serial_enabled": false,
+    "top_safe_area_px": 120
   },
   "release": {
     "include_gpt_tool": false,
