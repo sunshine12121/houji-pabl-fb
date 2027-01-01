@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
   "version": "v3.1.0",
-  "versionCode": 26,
-  "zipUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-b44e5e4/pabl_ota_bridge.zip",
+  "versionCode": 27,
+  "zipUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-be12db9/pabl_ota_bridge.zip",
   "changelog": "https://raw.githubusercontent.com/WASDDestroy/post-abl-fastboot/main/README.md",
   "pabl_fb": {
     "version": "v3.1.0",
-    "versionCode": 26,
-    "imgUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-b44e5e4/PABL-FB_HOUJI_20270101.img",
-    "sha256": "6f5c7acdf769e7e90abd4274bdba83677d0a054731e5cbaaa629997be01d817f",
-    "changelog": "https://github.com/WASDDestroy/post-abl-fastboot/releases/tag/v2027.01.01-b44e5e4"
+    "versionCode": 27,
+    "imgUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-be12db9/PABL-FB_HOUJI_20270101.img",
+    "sha256": "cc96973a1e4d6ff6e929b04afc5311a162d9e1a0614828c896e9cb97340ae4fe",
+    "changelog": "https://github.com/WASDDestroy/post-abl-fastboot/releases/tag/v2027.01.01-be12db9"
   },
   "devices": {
     "sm8650/xiaomi-houji": {
       "version": "v3.1.0",
-      "versionCode": 26,
-      "imgUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-b44e5e4/PABL-FB_HOUJI_20270101.img",
-      "sha256": "6f5c7acdf769e7e90abd4274bdba83677d0a054731e5cbaaa629997be01d817f",
-      "changelog": "https://github.com/WASDDestroy/post-abl-fastboot/releases/tag/v2027.01.01-b44e5e4",
+      "versionCode": 27,
+      "imgUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-be12db9/PABL-FB_HOUJI_20270101.img",
+      "sha256": "cc96973a1e4d6ff6e929b04afc5311a162d9e1a0614828c896e9cb97340ae4fe",
+      "changelog": "https://github.com/WASDDestroy/post-abl-fastboot/releases/tag/v2027.01.01-be12db9",
       "aliases": [
         "houji",
         "23127PN0CC",
