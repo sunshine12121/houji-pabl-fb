@@ -2875,31 +2875,6 @@ ProvisionKeyMintForNoAvb (BootInfo *Info, VOID *OrigBootBuf, UINTN OrigBootSize)
                             &Data.SystemVersion, &Data.SystemSecurityLevel);
   }
 
-  /* Third-party recovery images (e.g. TWRP) carry their own older AVB footer
-   * SPL.  Feeding that to keymint rolls the OS patch level back versus the
-   * Android session (stock boot footer), and HyperOS then demands a data wipe
-   * on the next normal boot.  In NO_AVB green mode the stock vbmeta chain
-   * properties (com.android.build.boot.os_version / security_patch) are the
-   * stable per-device values, independent of which recovery image is booted -
-   * always prefer them so every session presents the same keymint OS level. */
-  if (!UseRealOrange &&
-      ((VbhRes.ChainOsVersion != 0U) || (VbhRes.ChainSecurityPatch != 0U))) {
-    if ((VbhRes.ChainOsVersion != 0U) &&
-        (Data.SystemVersion != VbhRes.ChainOsVersion)) {
-      DEBUG ((EFI_D_ERROR,
-              "NoAVB KeyMint: normalizing OsVer 0x%x -> chain 0x%x\n",
-              Data.SystemVersion, VbhRes.ChainOsVersion));
-      Data.SystemVersion = VbhRes.ChainOsVersion;
-    }
-    if ((VbhRes.ChainSecurityPatch != 0U) &&
-        (Data.SystemSecurityLevel != VbhRes.ChainSecurityPatch)) {
-      DEBUG ((EFI_D_ERROR,
-              "NoAVB KeyMint: normalizing SPL 0x%x -> chain 0x%x\n",
-              Data.SystemSecurityLevel, VbhRes.ChainSecurityPatch));
-      Data.SystemSecurityLevel = VbhRes.ChainSecurityPatch;
-    }
-  }
-
   if (VbhRes.Valid) {
     CopyMem (mNoAvbVbhDigest, VbhRes.VbhSha256, AVB_SHA256_DIGEST_SIZE);
     CopyMem (mNoAvbCmdlineDigest, VbhRes.CmdlineDigest, VbhRes.CmdlineDigestLen);
