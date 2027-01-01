@@ -175,6 +175,7 @@
 	gQcomTokenSpaceGuid.PcdPablDefaultUiProfile
 	gQcomTokenSpaceGuid.PcdPablUiProfileMask
 	gQcomTokenSpaceGuid.PcdPablTopSafeAreaPx
+	gAndromedaPkgTokenSpaceGuid.PcdPablEarlyVerboseScreenLog
 
 [Depex]
 	TRUE

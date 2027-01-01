@@ -105,7 +105,10 @@ ApplyScreenLogDisplaySetting (
   IN BOOLEAN Enabled
   )
 {
-  BOOLEAN Effective = Enabled && !mScreenLogTempSuppressed;
+  /* Ring log (logfs) must stay on, but the on-screen console only runs
+     when the early-verbose PCD allows it. */
+  BOOLEAN Effective = Enabled && !mScreenLogTempSuppressed &&
+                      FixedPcdGetBool (PcdPablEarlyVerboseScreenLog);
   if (Effective) {
     BackUpBootLogoBltBuffer ();
   }

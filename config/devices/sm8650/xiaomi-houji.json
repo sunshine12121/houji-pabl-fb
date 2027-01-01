@@ -469,7 +469,7 @@
     "check_bds_linuxloader_only": true,
     "check_sec_finder_unit": false,
     "check_gpt4_templates": false,
-    "screen_serial_enabled": false,
+    "screen_serial_enabled": true,
     "top_safe_area_px": 120
   },
   "release": {
