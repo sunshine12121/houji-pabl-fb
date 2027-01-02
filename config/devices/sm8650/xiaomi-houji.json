@@ -1,5 +1,5 @@
 {
-  "_comment": "Xiaomi 14 (houji) PABL-FB device profile - ported from sunshine12121/post-abl-fastboot2 step26 baseline, LanaiPkg/mu_aloha build, self-contained src_overlay silicon",
+  "_comment": "Xiaomi 14 (houji) PABL-FB device profile adapted to OS4.0.2.0.XNCCNXM_17.0, LanaiPkg build, NO_AVB pseudolock",
   "soc": "sm8650",
   "silicon": "Sm8650",
   "device": "xiaomi-houji",
@@ -60,6 +60,7 @@
     "banner_model": "Xiaomi 14",
     "local_extracted_dir": null,
     "omitted_dxe_guids": [
+      "7942a7eb-b7d5-4e2e-b908-831e4de55b58",
       "3cf7f36e-5a97-496a-bb4b-d4f9937fa311"
     ],
     "required_dxe_guids": {},
@@ -69,7 +70,7 @@
     ],
     "apriori_order": [
       [
-        "EnvDxeEnhanced",
+        "EnvDxe",
         "90a49afd-422f-08ae-9611-e788d3804845"
       ],
       [
@@ -81,27 +82,23 @@
         "f541d663-4a48-40aa-aabf-ff158ccae34c"
       ],
       [
-        "DALSys",
+        "DALSYSDxe",
         "8e9bd160-b184-11df-94e2-0800200c9a66"
       ],
       [
-        "HWIODxeDriver",
+        "HWIODxe",
         "af9763a2-033b-4109-8e17-56a98d380c92"
       ],
       [
-        "ChipInfo",
+        "ChipInfoDxe",
         "10e193df-9966-44e7-b17c-59dd831e20fc"
       ],
       [
-        "PlatformInfoDxeDriver",
+        "PlatformInfoDxe",
         "b105211b-bbbd-4add-a3b0-d1cf4a52154c"
       ],
       [
-        "ProjectInfoDxe",
-        "0a8d6360-7ef3-11ea-b20f-b3a524584400"
-      ],
-      [
-        "HALIOMMU",
+        "HALIOMMUDxe",
         "9a00771f-36d4-4dd5-8916-c48ed9b16b86"
       ],
       [
@@ -129,6 +126,14 @@
         "cb29f4d1-7f37-4692-a416-93e82e219766"
       ],
       [
+        "Smp2pDxe",
+        "23f4e10e-3050-4073-b94c-b80d7ebc959e"
+      ],
+      [
+        "RscDxe",
+        "ea888df7-d431-44af-844c-7b29390f2758"
+      ],
+      [
         "VcsDxe",
         "8bd3b475-401a-4b0b-9315-edee61a1eae5"
       ],
@@ -141,28 +146,32 @@
         "5824f9de-17d2-4b1f-a5fe-5eb77fa53093"
       ],
       [
-        "ShmBridgeDxeLA",
+        "ShmBridgeDxe",
         "41ebb6a6-2c19-4c02-841d-848ce004a282"
       ],
       [
-        "ScmDxeCompat",
+        "TzDxe",
         "4b4973ee-401b-4f36-a6a9-533dfccdfc33"
       ],
       [
-        "DALTLMM",
+        "TLMMDxe",
         "8681cc5a-0df6-441e-b4b8-e915c538f067"
       ],
       [
-        "I2C",
+        "I2CDxe",
         "04de8591-d2b3-4077-bbbe-b12070094eb6"
       ],
       [
-        "SPMI",
+        "SPMIDxe",
         "2a7b4bef-80cd-49e1-b473-374ba4d673fc"
       ],
       [
         "ResetRuntimeDxe",
         "3ae17db7-3cc5-4b89-9304-9549211057ef"
+      ],
+      [
+        "PmicDxe",
+        "5776232e-082d-4b75-9a0e-fe1d13f7a5d9"
       ],
       [
         "DiskIoDxe",
@@ -181,11 +190,7 @@
         "0d35cd8e-97ea-4f9a-96af-0f0d89f76567"
       ],
       [
-        "PmicDxe",
-        "5776232e-082d-4b75-9a0e-fe1d13f7a5d9"
-      ],
-      [
-        "TzDxeLA",
+        "TzDxe",
         "cf6dfc66-14ab-4e13-84db-9c02912d1404"
       ],
       [
@@ -193,7 +198,11 @@
         "7db0793a-4402-4be1-906e-d0fabad2707e"
       ],
       [
-        "FvDxe",
+        "TsensDxe",
+        "f09ad92e-485c-9cdb-3e05-3385c38f94cc"
+      ],
+      [
+        "FvUtilsDxe",
         "16ae0290-fd71-4e89-8fe1-39a838cb538d"
       ],
       [
@@ -209,11 +218,15 @@
         "5d787b6c-6254-43f5-a7a8-cb25329cf97e"
       ],
       [
-        "SPI",
+        "EmbeddedMonotonicCounter",
+        "37795ba0-e1cf-4ed5-bd8b-16df6bcb1e1a"
+      ],
+      [
+        "SPIDxe",
         "7a32bd23-f735-4f57-aa1a-447d2fe3be0d"
       ],
       [
-        "HSUART",
+        "HSUartDxe",
         "8c102bba-15a9-4c40-8599-6d0f5689da5b"
       ],
       [
@@ -225,7 +238,7 @@
         "11faed4c-b21f-4d88-8e48-c4c28a1e50df"
       ],
       [
-        "QcomChargerDxeLA",
+        "QcomChargerDxe",
         "4bce7f36-428e-4393-99e3-7e0844404dba"
       ],
       [
@@ -237,7 +250,7 @@
         "94f8a6a7-dc34-4101-88c1-99179cceae83"
       ],
       [
-        "XhciPciEmulation",
+        "XhciPciEmulationDxe",
         "beb12bee-f6e1-11e1-9fb8-6c626de4aeb1"
       ],
       [
@@ -253,10 +266,6 @@
         "9fb4b4a7-42c0-4bcd-8540-9bcc6711f83e"
       ],
       [
-        "UsbMsdDxe",
-        "5af77f10-90df-4e7e-8325-a17ec09d5443"
-      ],
-      [
         "UsbConfigDxe",
         "cd823a4d-7dec-4531-ae5d-4134fa4127b8"
       ],
@@ -265,23 +274,19 @@
         "5bd181db-0487-4f1a-ae73-820e165611b3"
       ],
       [
-        "TsensDxe",
-        "f09ad92e-485c-9cdb-3e05-3385c38f94cc"
-      ],
-      [
-        "GpiDxe",
-        "569ea0de-b557-4043-84cf-01103fe516e5"
+        "UsbDeviceDxe",
+        "3299a266-15f0-4346-8318-716336736d3e"
       ],
       [
         "UCDxe",
         "5f0937cd-73f9-445e-b320-bb6fd5d3cbde"
       ],
       [
-        "RngDxe",
+        "RNGDxe",
         "b0d3689e-11f8-43c6-8ece-023a29cec35b"
       ],
       [
-        "SimpleTextInOutSerial",
+        "SimpleTextInOutSerialDxe",
         "857a8741-0eec-43bd-9482-27d14ed47d72"
       ],
       [
@@ -299,79 +304,31 @@
       [
         "RmVmDxe",
         "1d9cc582-7a90-4109-835b-0cb05b6762e1"
-      ],
-      [
-        "ParserDxe",
-        "4a568b8a-4d9d-4984-9c75-cee33698e451"
-      ],
-      [
-        "PsStateDxe",
-        "92bdcb29-d427-400e-847d-37345fc1d5f0"
-      ],
-      [
-        "UsbDeviceDxe",
-        "3299a266-15f0-4346-8318-716336736d3e"
-      ],
-      [
-        "UsbInitDxe",
-        "0a134f0e-075e-40b3-9c63-3b3906804663"
-      ],
-      [
-        "FontDxe",
-        "ed15ffd5-bc96-4107-9118-95366600188e"
-      ],
-      [
-        "EmbeddedMonotonicCounter",
-        "37795ba0-e1cf-4ed5-bd8b-16df6bcb1e1a"
       ]
     ],
     "dxe_binary_patches": {
-      "QcomWDogDxe": [
+      "UFSDxe": [
         [
-          "0x22A4",
+          "0x0B008",
+          "210080d2db060094"
+        ],
+        [
+          "0x12164",
+          "e00313aa0100805259fcff9703000014"
+        ],
+        [
+          "0x1A4B0",
           "00008052c0035fd6"
         ]
       ],
       "UsbConfigDxe": [
         [
-          "0x41F0",
-          "94000014"
+          "0x041E8",
+          "96000014"
         ],
         [
-          "0x561C",
+          "0x0561C",
           "0d000014"
-        ]
-      ],
-      "PmicDxe": [
-        [
-          "0x1CA70",
-          "00008052c0035fd6"
-        ],
-        [
-          "0x13748",
-          "00008052c0035fd6"
-        ]
-      ],
-      "QcomChargerDxeLA": [
-        [
-          "0xC43C",
-          "88008052280000b9e0031faac0035fd6"
-        ],
-        [
-          "0xDF08",
-          "096a9852090000b9f4031faa65000014"
-        ],
-        [
-          "0xE3B8",
-          "e0031faa"
-        ],
-        [
-          "0xE3BC",
-          "28038052"
-        ],
-        [
-          "0x4BD0",
-          "c80000902000805200c11039"
         ]
       ],
       "ClockDxe": [
@@ -380,49 +337,47 @@
           "000080d2c0035fd6"
         ]
       ],
-      "I2C": [
+      "PmicDxe": [
         [
-          "0x44FC",
+          "0x143EC",
+          "00008052c0035fd6"
+        ],
+        [
+          "0x1DAB4",
           "00008052c0035fd6"
         ]
       ],
-      "UFSDxe": [
+      "QcomChargerDxe": [
         [
-          "0xA468",
-          "210080d28f050094"
+          "0x8A94",
+          "88008052080000b9e0031faac0035fd6"
         ],
         [
-          "0x10F5C",
-          "e00313aa0100805259fcff9703000014"
+          "0xE8F0",
+          "086a9852080000b9e0031faac0035fd6"
         ],
         [
-          "0x19230",
-          "00008052c0035fd6"
+          "0xF05C",
+          "e0031faa"
         ],
         [
-          "0x1800C",
-          "00008052c0035fd6"
-        ],
+          "0xF064",
+          "22038052"
+        ]
+      ],
+      "QcomWDogDxe": [
         [
-          "0x18360",
-          "00008052c0035fd6"
-        ],
-        [
-          "0x18740",
-          "00008052c0035fd6"
-        ],
-        [
-          "0x187EC",
+          "0x022A4",
           "00008052c0035fd6"
         ]
       ],
-      "SPMI": [
+      "SPMIDxe": [
         [
-          "0x154C",
+          "0x0154C",
           "00008052c0035fd6"
         ],
         [
-          "0x2E58",
+          "0x02E58",
           "00008052c0035fd6"
         ]
       ]
@@ -477,90 +432,30 @@
     "generate_update_json": true
   },
   "firmware_extract": {
-    "baseline_version": "HOUJI-STOCK-2023-10-31",
-    "uefi_elf_sha256": "3e6547eab50f108a0de1e78b335fb1dceced9fffa07437c1138fbd7e5525c92c",
-    "vendor_boot_sha256": "126b621f13570f8f37769490e9441faa8ac61d39d53a37c979298e0337bae1e4",
+    "baseline_version": "OS4.0.2.0.XNCCNXM_17.0",
+    "uefi_elf_sha256": "038c10a1fffa8eaf18b2c6416eaf3a981ab055ea25ec6a1c0ac63fe41c618f04",
+    "vendor_boot_sha256": "9a5f44dba19bea9f2a5038fd7dcf3f92a819e2a1e2e7a12fe07c15cf18504e3a",
     "android_dtb_model": null,
-    "android_dtb_sha256": "f309cbed166206be2c266f39cdcebad40dd78c6f9c0a7d6e069ffbdbfba74f35",
-    "expected_raw_files_count": 54,
+    "android_dtb_sha256": "97e5d264423ace2be46c9d9cc8d3a10c24f6e02016868eb43071bb24554f2b0a",
+    "expected_raw_files_count": 72,
     "dxe_guids": {
-      "QcomPkg/Drivers/ASN1X509Dxe/ASN1X509Dxe.inf": "c2f9a4f5-f7b4-43e7-ba99-5ea804cc103a",
-      "QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf": "5bd181db-0487-4f1a-ae73-820e165611b3",
-      "QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.inf": "2e3042f3-2bb9-463f-8866-56d75b7c4ab0",
-      "QcomPkg/Drivers/ChipInfo/ChipInfo.inf": "10e193df-9966-44e7-b17c-59dd831e20fc",
-      "QcomPkg/Drivers/ClockDxe/ClockDxe.inf": "4db5dea6-5302-4d1a-8a82-677a683b0d29",
-      "QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf": "aba01ff8-2ccb-4e12-8b2e-cd3f4a742993",
-      "QcomPkg/Drivers/DALSys/DALSys.inf": "8e9bd160-b184-11df-94e2-0800200c9a66",
-      "QcomPkg/Drivers/DALTLMM/DALTLMM.inf": "8681cc5a-0df6-441e-b4b8-e915c538f067",
-      "QcomPkg/Drivers/DDRInfoDxe/DDRInfoDxe.inf": "7db0793a-4402-4be1-906e-d0fabad2707e",
-      "QcomPkg/Drivers/DiskIoDxe/DiskIoDxe.inf": "6b38f7b4-ad98-40e9-9093-aca2b5a253c4",
-      "QcomPkg/Drivers/EmbeddedMonotonicCounter/EmbeddedMonotonicCounter.inf": "37795ba0-e1cf-4ed5-bd8b-16df6bcb1e1a",
-      "QcomPkg/Drivers/EnvDxeEnhanced/EnvDxeEnhanced.inf": "90a49afd-422f-08ae-9611-e788d3804845",
-      "QcomPkg/Drivers/FontDxe/FontDxe.inf": "ed15ffd5-bc96-4107-9118-95366600188e",
-      "QcomPkg/Drivers/FvDxe/FvDxe.inf": "16ae0290-fd71-4e89-8fe1-39a838cb538d",
-      "QcomPkg/Drivers/GpiDxe/GpiDxe.inf": "569ea0de-b557-4043-84cf-01103fe516e5",
-      "QcomPkg/Drivers/HALIOMMU/HALIOMMU.inf": "9a00771f-36d4-4dd5-8916-c48ed9b16b86",
-      "QcomPkg/Drivers/HSUART/HSUART.inf": "8c102bba-15a9-4c40-8599-6d0f5689da5b",
-      "QcomPkg/Drivers/HWIODxeDriver/HWIODxeDriver.inf": "af9763a2-033b-4109-8e17-56a98d380c92",
-      "QcomPkg/Drivers/I2C/I2C.inf": "04de8591-d2b3-4077-bbbe-b12070094eb6",
-      "QcomPkg/Drivers/ICBDxe/ICBDxe.inf": "5824f9de-17d2-4b1f-a5fe-5eb77fa53093",
-      "QcomPkg/Drivers/IPCCDxe/IPCCDxe.inf": "42031f68-1f0b-429b-93f1-0eb0cf89ddbf",
-      "QcomPkg/Drivers/NpaDxe/NpaDxe.inf": "cb29f4d1-7f37-4692-a416-93e82e219711",
-      "QcomPkg/Drivers/ParserDxe/ParserDxe.inf": "4a568b8a-4d9d-4984-9c75-cee33698e451",
-      "QcomPkg/Drivers/PartitionDxe/PartitionDxe.inf": "1fa1f39e-feff-4aae-bd7b-38a070a3b609",
-      "QcomPkg/Drivers/PILDxe/PILDxe.inf": "1d317734-4083-47c6-83ea-e3a42f2a6bff",
-      "QcomPkg/Drivers/PILProxyDxe/PILProxyDxe.inf": "8cf9c920-d5e6-4dac-bef9-6e6a4eec7add",
-      "QcomPkg/Drivers/PlatformInfoDxeDriver/PlatformInfoDxeDriver.inf": "b105211b-bbbd-4add-a3b0-d1cf4a52154c",
-      "QcomPkg/Drivers/PmicDxe/PmicDxe.inf": "5776232e-082d-4b75-9a0e-fe1d13f7a5d9",
-      "QcomPkg/Drivers/PmicGlinkDxe/PmicGlinkDxe.inf": "6d4a9cf7-cc0c-42b0-aa89-f6a6a8d99273",
-      "QcomPkg/Drivers/ProjectInfoDxe/ProjectInfoDxe.inf": "0a8d6360-7ef3-11ea-b20f-b3a524584400",
-      "QcomPkg/Drivers/PsStateDxe/PsStateDxe.inf": "92bdcb29-d427-400e-847d-37345fc1d5f0",
-      "QcomPkg/Drivers/PwrUtilsDxe/PwrUtilsDxe.inf": "0401b830-bff9-44a2-a5f6-95734a33c017",
-      "QcomPkg/Drivers/QcomChargerDxeLA/QcomChargerDxeLA.inf": "4bce7f36-428e-4393-99e3-7e0844404dba",
-      "QcomPkg/Drivers/QcomWDogDxe/QcomWDogDxe.inf": "040e1e61-0afb-411b-9ec9-00f3fc59cc13",
-      "QcomPkg/Drivers/QRKSDxe/QRKSDxe.inf": "3cf7f36e-5a97-496a-bb4b-d4f9937fa311",
-      "QcomPkg/Drivers/ResetRuntimeDxe/ResetRuntimeDxe.inf": "3ae17db7-3cc5-4b89-9304-9549211057ef",
-      "QcomPkg/Drivers/RmVmDxe/RmVmDxe.inf": "1d9cc582-7a90-4109-835b-0cb05b6762e1",
-      "QcomPkg/Drivers/RngDxe/RngDxe.inf": "b0d3689e-11f8-43c6-8ece-023a29cec35b",
-      "QcomPkg/Drivers/RpmhDxe/RpmhDxe.inf": "cb29f4d1-7f37-4692-a416-93e82e219766",
-      "QcomPkg/Drivers/ScmDxeCompat/ScmDxeCompat.inf": "4b4973ee-401b-4f36-a6a9-533dfccdfc33",
-      "QcomPkg/Drivers/SdccDxe/SdccDxe.inf": "f10f76db-42c1-533f-34a8-69be24653110",
-      "QcomPkg/Drivers/SecRSADxe/SecRSADxe.inf": "32c71e68-83a8-46ed-aed1-094e71b12057",
-      "QcomPkg/Drivers/ShmBridgeDxeLA/ShmBridgeDxeLA.inf": "41ebb6a6-2c19-4c02-841d-848ce004a282",
-      "QcomPkg/Drivers/SimpleTextInOutSerial/SimpleTextInOutSerial.inf": "857a8741-0eec-43bd-9482-27d14ed47d72",
-      "QcomPkg/Drivers/SmemDxe/SmemDxe.inf": "f541d663-4a48-40aa-aabf-ff158ccae34c",
-      "QcomPkg/Drivers/SPI/SPI.inf": "7a32bd23-f735-4f57-aa1a-447d2fe3be0d",
-      "QcomPkg/Drivers/SPMI/SPMI.inf": "2a7b4bef-80cd-49e1-b473-374ba4d673fc",
-      "QcomPkg/Drivers/SPSSDxe/SPSSDxe.inf": "5d787b6c-6254-43f5-a7a8-cb25329cf97e",
-      "QcomPkg/Drivers/TsensDxe/TsensDxe.inf": "f09ad92e-485c-9cdb-3e05-3385c38f94cc",
-      "QcomPkg/Drivers/TzDxeLA/TzDxeLA.inf": "cf6dfc66-14ab-4e13-84db-9c02912d1404",
-      "QcomPkg/Drivers/UCDxe/UCDxe.inf": "5f0937cd-73f9-445e-b320-bb6fd5d3cbde",
-      "QcomPkg/Drivers/UFSDxe/UFSDxe.inf": "0d35cd8e-97ea-4f9a-96af-0f0d89f76567",
-      "QcomPkg/Drivers/ULogDxe/ULogDxe.inf": "e43128a8-8692-42b6-8afa-676158578d18",
-      "QcomPkg/Drivers/UsbBusDxe/UsbBusDxe.inf": "240612b7-a063-11d4-9a3a-0090273fc14d",
-      "QcomPkg/Drivers/UsbConfigDxe/UsbConfigDxe.inf": "cd823a4d-7dec-4531-ae5d-4134fa4127b8",
-      "QcomPkg/Drivers/UsbDeviceDxe/UsbDeviceDxe.inf": "3299a266-15f0-4346-8318-716336736d3e",
-      "QcomPkg/Drivers/UsbfnDwc3Dxe/UsbfnDwc3Dxe.inf": "94f8a6a7-dc34-4101-88c1-99179cceae83",
-      "QcomPkg/Drivers/UsbInitDxe/UsbInitDxe.inf": "0a134f0e-075e-40b3-9c63-3b3906804663",
-      "QcomPkg/Drivers/UsbMassStorageDxe/UsbMassStorageDxe.inf": "9fb4b4a7-42c0-4bcd-8540-9bcc6711f83e",
-      "QcomPkg/Drivers/UsbMsdDxe/UsbMsdDxe.inf": "5af77f10-90df-4e7e-8325-a17ec09d5443",
-      "QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf": "11faed4c-b21f-4d88-8e48-c4c28a1e50df",
-      "QcomPkg/Drivers/VcsDxe/VcsDxe.inf": "8bd3b475-401a-4b0b-9315-edee61a1eae5",
-      "QcomPkg/Drivers/VerifiedBootDxe/VerifiedBootDxe.inf": "fd975fb5-92c3-40b3-b05c-9c434326ab64",
-      "QcomPkg/Drivers/XhciDxe/XhciDxe.inf": "b7f50e91-a759-412c-ade4-dcd03e7f7c28",
-      "QcomPkg/Drivers/XhciPciEmulation/XhciPciEmulation.inf": "beb12bee-f6e1-11e1-9fb8-6c626de4aeb1",
       "QcomPkg/Drivers/Smp2pDxe/Smp2pDxe.inf": "23f4e10e-3050-4073-b94c-b80d7ebc959e",
-      "QcomPkg/Drivers/RscDxe/RscDxe.inf": "ea888df7-d431-44af-844c-7b29390f2758"
+      "QcomPkg/Drivers/RscDxe/RscDxe.inf": "ea888df7-d431-44af-844c-7b29390f2758",
+      "QcomPkg/Drivers/TzDxe/ScmDxeCompat.inf": "4b4973ee-401b-4f36-a6a9-533dfccdfc33",
+      "QcomPkg/Drivers/TzDxe/TzDxeLA.inf": "cf6dfc66-14ab-4e13-84db-9c02912d1404",
+      "QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf": "41ebb6a6-2c19-4c02-841d-848ce004a282",
+      "QcomPkg/Drivers/QcomChargerDxe/QcomChargerDxeLA.inf": "4bce7f36-428e-4393-99e3-7e0844404dba",
+      "QcomPkg/Drivers/VerifiedBootDxe/VerifiedBootDxe.inf": "fd975fb5-92c3-40b3-b05c-9c434326ab64",
+      "QcomPkg/Drivers/FvUtilsDxe/FvUtilsDxe.inf": "16ae0290-fd71-4e89-8fe1-39a838cb538d"
     },
     "patched_dxe_sha256": {
+      "UFSDxe": "3b63e65533ff8bfeca3e4c3b47de0174d788fee70b1077e2e51fac4021350872",
+      "UsbConfigDxe": "2db03813f4198e8183b5aa5eb99bcc6d57cc0689b9f91768802ca2c05acf7097",
+      "ClockDxe": "e6a924e8d294548b7e70ff83e2216e40262710af2a5e5816b546c8989b1e9994",
+      "PmicDxe": "cad5168cf507710bef3896c7dea21f9f148a3a878a67a15602f07b3c1d8b7272",
+      "QcomChargerDxe": "718c9e32f3351352bc22db044b99df9a5d93ffec24624a6fedf39c87f571d8cf",
       "QcomWDogDxe": "a46318a52aa819d6711c4d418a6886effb8843b91aa2dc1788a6808604d664a3",
-      "UsbConfigDxe": "91b4f46ffa442ad9a82cde42408964bc64ae468cb33928847306b03175b31fbf",
-      "PmicDxe": "3b2fe434504c20b203b6b9a6fda13e0a75ad239d195458382f71796062334ad2",
-      "QcomChargerDxeLA": "6dacb4f4946508720eaca7ef8352e48a8fc34c729a5e2f7f129dfe74c8947392",
-      "ClockDxe": "37fd94c93442be57f0745264131756939e3104980d2220f7b0b6f0bd7662519c",
-      "I2C": "2b063cb636687c51310f87a7ab8126a1f5ea9b4c739465398d88d1a03c3fd6ab",
-      "UFSDxe": "441535e595f8c0ea51da25eb7019e8bd3c1ee9e855e90a9d1fe6f6d398f7d3ec",
-      "SPMI": "26e3d9e69f65d46413c57ed4f5f487bec2582e47dab48356b80b128bdbcf2f2b"
+      "SPMIDxe": "92d56a018f295fb78e75aee272b27ea1e70466996c8d92194a9d088a95377562"
     }
   }
 }

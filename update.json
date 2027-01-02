@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
   "version": "v3.1.0",
-  "versionCode": 33,
+  "versionCode": 37,
   "zipUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-935c48f/pabl_ota_bridge.zip",
-  "changelog": "https://raw.githubusercontent.com/WASDDestroy/post-abl-fastboot/main/README.md",
+  "changelog": "https://raw.githubusercontent.com/Suk-ldev/houji-pabl-fb/main/docs/changelog/v2027.01.03-houji-os4.0.2.md",
   "pabl_fb": {
     "version": "v3.1.0",
-    "versionCode": 33,
-    "imgUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-935c48f/PABL-FB_HOUJI_20270101.img",
-    "sha256": "c5ec079e77b99edaef69945e192c7fa6577370c5c534a84ee838b248672d3be7",
-    "changelog": "https://github.com/WASDDestroy/post-abl-fastboot/releases/tag/v2027.01.01-935c48f"
+    "versionCode": 37,
+    "imgUrl": "https://github.com/Suk-ldev/houji-pabl-fb/releases/download/v2027.01.03-houji-os4.0.2/PABL-FB_HOUJI_OS4.0.2.img",
+    "sha256": "feef383c648b722abcb6cdbe6e9ae2b0698b59d3975e9a85287b6c5d6678871c",
+    "changelog": "https://github.com/Suk-ldev/houji-pabl-fb/releases/tag/v2027.01.03-houji-os4.0.2"
   },
   "devices": {
     "sm8650/xiaomi-houji": {
       "version": "v3.1.0",
-      "versionCode": 33,
-      "imgUrl": "https://github.com/WASDDestroy/post-abl-fastboot/releases/download/v2027.01.01-935c48f/PABL-FB_HOUJI_20270101.img",
-      "sha256": "c5ec079e77b99edaef69945e192c7fa6577370c5c534a84ee838b248672d3be7",
-      "changelog": "https://github.com/WASDDestroy/post-abl-fastboot/releases/tag/v2027.01.01-935c48f",
+      "versionCode": 37,
+      "imgUrl": "https://github.com/Suk-ldev/houji-pabl-fb/releases/download/v2027.01.03-houji-os4.0.2/PABL-FB_HOUJI_OS4.0.2.img",
+      "sha256": "feef383c648b722abcb6cdbe6e9ae2b0698b59d3975e9a85287b6c5d6678871c",
+      "changelog": "https://github.com/Suk-ldev/houji-pabl-fb/releases/tag/v2027.01.03-houji-os4.0.2",
       "aliases": [
         "houji",
         "23127PN0CC",
